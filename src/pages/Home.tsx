@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Building2, Code2, Handshake, CheckCircle2, Menu, X, ArrowRight, Send } from 'lucide-react';
 
-const CTA_LINK = 'https://api.whatsapp.com/send/?phone=%2B55149981435705&text=Ol%C3%A1!+Encontrei+seu+contato+no+site+e+gostaria+de+saber+mais+sobre+a+SoluVentures&type=phone_number&app_absent=0';
+const CTA_LINK = 'https://api.whatsapp.com/send/?phone=%2B5514981435705&text=Ol%C3%A1!+Encontrei+seu+contato+no+site+e+gostaria+de+saber+mais+sobre+a+SoluVentures&type=phone_number&app_absent=0';
 
 const FadeInUp = ({ children, delay = 0, className = "" }: { children: React.ReactNode, delay?: number, className?: string }) => {
   const [isVisible, setIsVisible] = useState(false);
